@@ -1,5 +1,26 @@
 [
   {
+    "id": "43a21c46-54b9-5459-91cd-a29dffee88ae",
+    "slug": "smashout",
+    "title": {
+      "es": "SmashOut — peleas en 3D donde la ciudad es el arma",
+      "en": "SmashOut — 3D brawls where the city is the weapon"
+    },
+    "summary": {
+      "es": "Juego de peleas uno contra uno en desarrollo: la pantalla grande muestra el combate y cada jugador usa su celular como control. Cada golpe arranca pedazos de una ciudad hecha de bloques, y el más fuerte puede levantar un auto y lanzarlo. Todo está hecho con código.",
+      "en": "A one-on-one fighting game in development: the big screen shows the fight and each player uses their phone as the controller. Every hit tears chunks out of a city made of blocks, and the strongest fighter can lift a car and throw it. Everything is made in code."
+    },
+    "description_long": {
+      "es": "La idea es sentirse en una transmisión de pelea imposible: llegas con el celular, escaneas un código y tu personaje aparece en la tele. El celular trae palanca y botones de golpe, salto, esquiva, habilidades y definitivo; la tele dibuja el combate y un servidor decide todo para que dos pantallas vean exactamente lo mismo.\n\nYa funcionan el duelo completo y la ciudad. El duelo va de la fila a tres rondas por nocaut y a la hoja de resultados con experiencia y subida de nivel, y se puede jugar contra bots o con dos celulares. La ciudad se rompe en cualquier punto en bloques de 12.5 cm: los cuerpos atraviesan fachadas, los autos tallan muros y la fuerza importa —uno fuerte levanta un taxi y lo lanza; uno débil se dobla y no lo mueve—. Lo sostienen pruebas automáticas y partidas de bots que comparan las dos pantallas.\n\nSigue en construcción: faltan el vestíbulo compartido, la personalización de personajes, los efectos de impacto, los modos por equipos y el sonido. Hecho con Three.js y Bun, sin modelos, texturas, imágenes ni audio de terceros. Aún no está publicado.",
+      "en": "The idea is to feel like the star of an impossible fight broadcast: you arrive with your phone, scan a code and your fighter appears on the TV. The phone has a stick and buttons for hit, jump, dodge, abilities and ultimate; the TV draws the fight and a server decides everything so two screens see exactly the same thing.\n\nThe full duel and the city already work. A duel goes from the queue to three knockout rounds and a results sheet with experience and level-ups, playable against bots or with two phones. The city breaks anywhere into 12.5 cm blocks: bodies smash through façades, cars carve walls and strength matters —a strong fighter lifts a taxi and throws it; a weak one strains and cannot move it—. Automated tests and bot matches that compare both screens back it up.\n\nIt is still being built: the shared lobby, character customisation, impact effects, team modes and sound are pending. Built with Three.js and Bun, with no third-party models, textures, images or audio. Not published yet."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": null,
+    "tags": ["Three.js", "Bun", "WebSocket", "TypeScript", "Game"],
+    "published_at": "2026-12-02T12:00:00-07:00"
+  },
+  {
     "id": "8874ea01-044f-5cc7-8d3f-b5e3243f869d",
     "slug": "towerlong",
     "title": {
@@ -7,18 +28,18 @@
       "en": "TowerLong — 3D showroom for a 20-storey tower"
     },
     "summary": {
-      "es": "Showroom web fotorrealista de una torre residencial conceptual en Tres Ríos, Culiacán: se vuela sobre la ciudad real, se toca un piso en la fachada para ver sus residencias y se cambia la luz entre día, atardecer y noche.",
-      "en": "A photorealistic web showroom for a concept residential tower in Tres Ríos, Culiacán: fly over the real city, tap a floor on the façade to see its homes, and switch the light between day, sunset and night."
+      "es": "Showroom web fotorrealista de una torre residencial conceptual en Tres Ríos, Culiacán: abre con la vista aérea de la ciudad real y siete lugares cercanos con su ruta; cada piso se toca en un elevador lateral y se ve desde arriba, sin techo, con el precio de cada residencia y WhatsApp a un toque.",
+      "en": "A photorealistic web showroom for a concept residential tower in Tres Ríos, Culiacán: it opens on an aerial view of the real city with seven nearby places and their routes; every floor is tapped on a side elevator and seen from above with the roof off, showing each home's price and one-tap WhatsApp."
     },
     "description_long": {
-      "es": "TowerLong es una torre conceptual de 20 pisos junto al río en Tres Ríos, Culiacán, pensada para mostrar cómo se vendería un desarrollo vertical sin maqueta ni renders estáticos.\n\nLa visita empieza con un vuelo sobre la ciudad real, reconstruida desde datos abiertos: foto satelital, relieve, miles de edificios, el río y los árboles detectados en la imagen, con distancias medidas a los puntos de interés. La torre tiene un elevador lateral con sus 20 pisos: al tocar uno se resalta en la fachada y se ven sus residencias, se puede filtrar y se entra a los interiores y a la vista desde cada piso. El cielo, el sol, las nubes y las sombras son físicos y cambian entre día, atardecer y noche.\n\nDonde la cámara se detiene, una foto generada desde esa toma exacta se proyecta sobre el 3D para que la imagen se vea de catálogo sin perder el movimiento. Hecho con Three.js, atmósfera y nubes volumétricas, posproceso y calidad adaptativa; se mejora en ciclos con propuestas que Diego aprueba. Precios y disponibilidad son de ejemplo. Publicado en semiproducción bajo Lienox.",
-      "en": "TowerLong is a 20-storey concept tower by the river in Tres Ríos, Culiacán, built to show how a high-rise development could be sold without a physical model or static renders.\n\nThe visit opens with a flight over the real city, rebuilt from open data: satellite imagery, terrain, thousands of buildings, the river and the trees detected in the image, with measured distances to nearby landmarks. The tower has a side elevator listing its 20 floors: tapping one highlights it on the façade and shows its homes, which can be filtered, plus the interiors and the view from each floor. Sky, sun, clouds and shadows are physically based and switch between day, sunset and night.\n\nWherever the camera stops, a photo generated from that exact shot is projected onto the 3D so the frame looks like a brochure without losing motion. Built with Three.js, volumetric atmosphere and clouds, post-processing and adaptive quality; it improves in cycles of proposals that Diego approves. Prices and availability are sample data. Published in semi-production under Lienox."
+      "es": "TowerLong es una torre conceptual de 20 pisos junto al río en Tres Ríos, Culiacán, pensada para mostrar cómo se vendería un desarrollo vertical sin maqueta ni renders sueltos.\n\nLa visita abre con la vista aérea de la ciudad real, reconstruida desde datos abiertos —foto satelital, relieve, miles de edificios, el río y los árboles detectados en la imagen—, con siete lugares cercanos (parque, centro comercial, catedral, universidad, hospital, aeropuerto) y su ruta dibujada sobre la calle con distancia y tiempo. Un elevador lateral lista los 20 pisos con cuántas residencias quedan y desde qué precio; al tocar uno, la cámara baja a la planta vista desde arriba, sin techo, con cada residencia marcada con su precio o como vendida, y un botón para escribir a ventas. La luz cambia entre día, atardecer y noche, y se puede filtrar lo disponible.\n\nCada vista es un «mapa de fotos»: imágenes generadas desde el propio modelo para cada hora del día, mezcladas sobre el 3D para que se vea de catálogo sin perder el movimiento. La interfaz se simplificó a pocos toques en computadora y celular. Hecho con Three.js, atmósfera y nubes volumétricas, posproceso y calidad adaptativa; se mejora en ciclos de propuestas que Diego aprueba. Precios y disponibilidad son de ejemplo. Publicado en semiproducción bajo Lienox.",
+      "en": "TowerLong is a 20-storey concept tower by the river in Tres Ríos, Culiacán, built to show how a high-rise development could be sold without a physical model or loose renders.\n\nThe visit opens on an aerial view of the real city, rebuilt from open data —satellite imagery, terrain, thousands of buildings, the river and the trees detected in the image—, with seven nearby places (park, mall, cathedral, university, hospital, airport) and their route drawn on the street with distance and time. A side elevator lists the 20 floors with how many homes are left and their starting price; tapping one takes the camera down to the floor plan seen from above with the roof off, each home marked with its price or as sold, plus a button to message sales. The light switches between day, sunset and night, and available homes can be filtered.\n\nEvery view is a \"photo map\": images generated from the model itself for each time of day, blended over the 3D so it looks like a brochure without losing motion. The interface was trimmed to a few taps on desktop and phone. Built with Three.js, volumetric atmosphere and clouds, post-processing and adaptive quality; it improves in cycles of proposals that Diego approves. Prices and availability are sample data. Published in semi-production under Lienox."
     },
     "cover_image_url": null,
     "repo_url": null,
     "demo_url": "https://towerlong.lienox.com",
     "tags": ["Three.js", "WebGL", "GIS", "Vite", "Bun"],
-    "published_at": "2026-12-01T12:00:00-07:00"
+    "published_at": "2026-12-02T12:00:00-07:00"
   },
   {
     "id": "28a3fd2c-3a8a-5a0e-bc92-25017214c402",
@@ -40,6 +61,27 @@
     "demo_url": "https://las-ilusiones-residencial.com",
     "tags": ["Three.js", "WebGL", "GIS", "Vite", "Bun"],
     "published_at": "2026-11-30T12:00:00-07:00"
+  },
+  {
+    "id": "9fe489d4-457b-55ca-8f74-1419810b1c40",
+    "slug": "puente-pedro-infante",
+    "title": {
+      "es": "Puente Pedro Infante — así va a quedar, en 3D",
+      "en": "Pedro Infante Bridge — how it will look, in 3D"
+    },
+    "summary": {
+      "es": "Presentación web 3D del nuevo puente vehicular sobre el bulevar Pedro Infante en Culiacán, sobre la ciudad real: se recorren seis lugares con su ficha, se compara la obra hoy contra terminada, se cambia la hora del día y se cruza el puente en auto.",
+      "en": "A 3D web presentation of the new road bridge over Pedro Infante Boulevard in Culiacán, set in the real city: tour six places with their facts, compare the work today against finished, change the time of day and drive across the bridge."
+    },
+    "description_long": {
+      "es": "Una obra en construcción es difícil de imaginar desde la calle. Esta presentación la pone sobre la ciudad real para que cualquiera vea «así va a quedar» desde el celular o en una pantalla grande.\n\nSe recorren seis lugares —el puente, la rampa al malecón, el paso a Juntas del Humaya, la Presa Derivadora, el Congreso y el bulevar—, cada uno con datos y su fuente: 342 metros, cuatro carriles de acero y concreto, rampa al Malecón y fin previsto en marzo de 2027. Se compara «Hoy» contra «Terminado», se elige entre día, tarde, atardecer y noche, se cruza el puente en auto y «Presentar» lo vuelve un recorrido de cine en una sola toma.\n\nEl entorno sale de datos abiertos: foto satelital, relieve, más de cinco mil edificios, veinte mil árboles detectados en la foto, los ríos y el sol en el rumbo real de Culiacán. La forma exacta del puente es ilustrativa porque no hay renders oficiales, y la página lo dice. Hecho con Three.js y Vite; se presentó con un reel en redes y aún no tiene dirección pública.",
+      "en": "A bridge under construction is hard to picture from the street. This presentation sets it in the real city so anyone can see how it will look, on a phone or a big screen.\n\nYou tour six places —the bridge, the ramp to the riverside walk, the underpass to Juntas del Humaya, the Derivadora Dam, the State Congress and the boulevard—, each with facts and their source: 342 metres, four steel-and-concrete lanes, a ramp to the Malecón and completion expected in March 2027. You compare \"Today\" against \"Finished\", pick day, afternoon, sunset or night, drive across the bridge, and \"Present\" turns it into a single-take cinematic tour.\n\nThe surroundings come from open data: satellite imagery, terrain, more than five thousand buildings, twenty thousand trees detected in the photo, the rivers and the sun at Culiacán's real bearing. The bridge's exact shape is illustrative because there are no official renders, and the page says so. Built with Three.js and Vite; it was shown with a social-media reel and has no public address yet."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": null,
+    "tags": ["Three.js", "WebGL", "GIS", "Vite"],
+    "published_at": "2026-11-28T12:00:00-07:00"
   },
   {
     "id": "957bbc5a-dc99-5268-9564-47b93217255a",

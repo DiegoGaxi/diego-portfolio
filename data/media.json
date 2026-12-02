@@ -283,8 +283,8 @@
         "w": 1280,
         "h": 800,
         "alt": {
-          "es": "Vista aérea de Culiacán con la torre junto al río y el elevador de 20 pisos a la derecha",
-          "en": "Aerial view of Culiacán with the tower by the river and the 20-floor elevator on the right"
+          "es": "Vista aérea de Tres Ríos con la torre junto al río, los lugares cercanos y el elevador de 20 pisos",
+          "en": "Aerial view of Tres Ríos with the tower by the river, nearby places and the 20-floor elevator"
         }
       },
       {
@@ -292,8 +292,8 @@
         "w": 1280,
         "h": 800,
         "alt": {
-          "es": "La torre de TowerLong al atardecer, vista desde el río, con los controles de día, atardecer y noche",
-          "en": "The TowerLong tower at sunset seen from the river, with day, sunset and night controls"
+          "es": "Planta del piso 18 vista desde arriba sin techo, con el precio de cada residencia y una marcada como vendida",
+          "en": "Floor 18 plan seen from above with the roof off, each home's price and one marked as sold"
         }
       }
     ]
@@ -386,6 +386,52 @@
         "alt": {
           "es": "Panel del dueño con ventas de hoy, tickets y nivel de inventario por sucursal",
           "en": "Owner's dashboard with today's sales, tickets and stock level per branch"
+        }
+      }
+    ]
+  },
+  "smashout": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/smashout/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Duelo en una calle de bloques con barras de vida, reloj de ronda y el letrero «4 golpes»",
+          "en": "Duel on a block-built street with health bars, round clock and a \"4 hits\" banner"
+        }
+      },
+      {
+        "src": "projects/smashout/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Un peleador lanza un auto por la calle junto a una gasolinera, con la estela del lanzamiento",
+          "en": "A fighter hurls a car down the street by a gas station, with the throw's trail"
+        }
+      }
+    ]
+  },
+  "puente-pedro-infante": {
+    "kind": "phone",
+    "shots": [
+      {
+        "src": "projects/puente-pedro-infante/1.webp",
+        "w": 720,
+        "h": 1280,
+        "alt": {
+          "es": "Vista aérea del puente sobre el bulevar Pedro Infante con el texto «Así va a quedar»",
+          "en": "Aerial view of the bridge over Pedro Infante Boulevard with the line \"How it will look\""
+        }
+      },
+      {
+        "src": "projects/puente-pedro-infante/2.webp",
+        "w": 720,
+        "h": 1280,
+        "alt": {
+          "es": "Autos sobre los cuatro carriles del puente con sus luminarias",
+          "en": "Cars on the bridge's four lanes with its street lights"
         }
       }
     ]
