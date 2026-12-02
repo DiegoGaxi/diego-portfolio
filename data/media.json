@@ -228,5 +228,166 @@
         }
       }
     ]
+  },
+  "tormenta": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/tormenta/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Portada de Tormenta: «¿Esto es un videojuego?» sobre el caza volando hacia la tormenta",
+          "en": "Tormenta cover: \"Is this a video game?\" over the jet flying into the storm"
+        }
+      },
+      {
+        "src": "projects/tormenta/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "El caza vuela junto al leviatán de cristal que emerge del mar, con la costa en llamas",
+          "en": "The jet flies past the crystal leviathan rising from the sea, with the coast on fire"
+        }
+      }
+    ]
+  },
+  "volcan": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/volcan/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Portada de Volcán: «Esto tampoco es un video» junto al volcán en erupción de noche",
+          "en": "Volcán cover: \"This isn't a video either\" beside the volcano erupting at night"
+        }
+      },
+      {
+        "src": "projects/volcan/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Modo helicóptero: el helicóptero sobre el mar junto a la ladera, con sus controles a la vista",
+          "en": "Helicopter mode: the helicopter over the sea beside the slope, with its controls on screen"
+        }
+      }
+    ]
+  },
+  "towerlong": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/towerlong/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Vista aérea de Culiacán con la torre junto al río y el elevador de 20 pisos a la derecha",
+          "en": "Aerial view of Culiacán with the tower by the river and the 20-floor elevator on the right"
+        }
+      },
+      {
+        "src": "projects/towerlong/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "La torre de TowerLong al atardecer, vista desde el río, con los controles de día, atardecer y noche",
+          "en": "The TowerLong tower at sunset seen from the river, with day, sunset and night controls"
+        }
+      }
+    ]
+  },
+  "ilusiones-recorrido": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/ilusiones-recorrido/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Vista aérea de la privada Las Ilusiones con el acceso, la casa club y los lotes numerados",
+          "en": "Aerial view of the Las Ilusiones community with the entrance, clubhouse and numbered lots"
+        }
+      },
+      {
+        "src": "projects/ilusiones-recorrido/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Ruta trazada desde la privada hasta Plaza Sendero sobre la ciudad real",
+          "en": "Route drawn from the community to Plaza Sendero over the real city"
+        }
+      }
+    ]
+  },
+  "casa-estero": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/casa-estero/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Portada de Casa Estero: la Tierra vista desde el espacio con el título",
+          "en": "Casa Estero cover: Earth seen from space with the title"
+        }
+      },
+      {
+        "src": "projects/casa-estero/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "El lote de 7 m con la casa proyectada levantándose, sus metros, recámaras y baños",
+          "en": "The 7 m lot with the planned house rising, its size, bedrooms and bathrooms"
+        }
+      }
+    ]
+  },
+  "hub-domotico": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/hub-domotico/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Render 3D de la placa del hub con el módulo, los puertos USB y los conectores",
+          "en": "3D render of the hub board with the module, USB ports and connectors"
+        }
+      },
+      {
+        "src": "projects/hub-domotico/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Vista explotada de la carcasa: tapa, placa y base",
+          "en": "Exploded view of the enclosure: lid, board and base"
+        }
+      }
+    ]
+  },
+  "deposito-sanchez": {
+    "kind": "desktop",
+    "shots": [
+      {
+        "src": "projects/deposito-sanchez/1.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Página de venta: «El punto de venta que no para, con o sin internet» junto a una caja de ejemplo",
+          "en": "Sales page: \"The point of sale that never stops, online or offline\" beside a sample till"
+        }
+      },
+      {
+        "src": "projects/deposito-sanchez/2.webp",
+        "w": 1280,
+        "h": 800,
+        "alt": {
+          "es": "Panel del dueño con ventas de hoy, tickets y nivel de inventario por sucursal",
+          "en": "Owner's dashboard with today's sales, tickets and stock level per branch"
+        }
+      }
+    ]
   }
 }

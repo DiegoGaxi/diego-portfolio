@@ -1,5 +1,131 @@
 [
   {
+    "id": "8874ea01-044f-5cc7-8d3f-b5e3243f869d",
+    "slug": "towerlong",
+    "title": {
+      "es": "TowerLong — showroom 3D de una torre de 20 pisos",
+      "en": "TowerLong — 3D showroom for a 20-storey tower"
+    },
+    "summary": {
+      "es": "Showroom web fotorrealista de una torre residencial conceptual en Tres Ríos, Culiacán: se vuela sobre la ciudad real, se toca un piso en la fachada para ver sus residencias y se cambia la luz entre día, atardecer y noche.",
+      "en": "A photorealistic web showroom for a concept residential tower in Tres Ríos, Culiacán: fly over the real city, tap a floor on the façade to see its homes, and switch the light between day, sunset and night."
+    },
+    "description_long": {
+      "es": "TowerLong es una torre conceptual de 20 pisos junto al río en Tres Ríos, Culiacán, pensada para mostrar cómo se vendería un desarrollo vertical sin maqueta ni renders estáticos.\n\nLa visita empieza con un vuelo sobre la ciudad real, reconstruida desde datos abiertos: foto satelital, relieve, miles de edificios, el río y los árboles detectados en la imagen, con distancias medidas a los puntos de interés. La torre tiene un elevador lateral con sus 20 pisos: al tocar uno se resalta en la fachada y se ven sus residencias, se puede filtrar y se entra a los interiores y a la vista desde cada piso. El cielo, el sol, las nubes y las sombras son físicos y cambian entre día, atardecer y noche.\n\nDonde la cámara se detiene, una foto generada desde esa toma exacta se proyecta sobre el 3D para que la imagen se vea de catálogo sin perder el movimiento. Hecho con Three.js, atmósfera y nubes volumétricas, posproceso y calidad adaptativa; se mejora en ciclos con propuestas que Diego aprueba. Precios y disponibilidad son de ejemplo. Publicado en semiproducción bajo Lienox.",
+      "en": "TowerLong is a 20-storey concept tower by the river in Tres Ríos, Culiacán, built to show how a high-rise development could be sold without a physical model or static renders.\n\nThe visit opens with a flight over the real city, rebuilt from open data: satellite imagery, terrain, thousands of buildings, the river and the trees detected in the image, with measured distances to nearby landmarks. The tower has a side elevator listing its 20 floors: tapping one highlights it on the façade and shows its homes, which can be filtered, plus the interiors and the view from each floor. Sky, sun, clouds and shadows are physically based and switch between day, sunset and night.\n\nWherever the camera stops, a photo generated from that exact shot is projected onto the 3D so the frame looks like a brochure without losing motion. Built with Three.js, volumetric atmosphere and clouds, post-processing and adaptive quality; it improves in cycles of proposals that Diego approves. Prices and availability are sample data. Published in semi-production under Lienox."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": "https://towerlong.lienox.com",
+    "tags": ["Three.js", "WebGL", "GIS", "Vite", "Bun"],
+    "published_at": "2026-12-01T12:00:00-07:00"
+  },
+  {
+    "id": "28a3fd2c-3a8a-5a0e-bc92-25017214c402",
+    "slug": "ilusiones-recorrido",
+    "title": {
+      "es": "Las Ilusiones — recorrido 3D fotorrealista",
+      "en": "Las Ilusiones — photorealistic 3D tour"
+    },
+    "summary": {
+      "es": "La segunda generación del showroom de Las Ilusiones: un recorrido 3D tipo videojuego por la privada, que baja desde la ciudad real, marca la ruta a los puntos cercanos y deja tocar cada amenidad y cada uno de los 63 lotes.",
+      "en": "The second generation of the Las Ilusiones showroom: a game-like 3D tour of the community that descends from the real city, draws the route to nearby landmarks and lets you tap every amenity and each of the 63 lots."
+    },
+    "description_long": {
+      "es": "Después del primer showroom, el reto fue que la privada se viera con calidad de render arquitectónico y se moviera como un videojuego, incluso en una computadora modesta (la meta es 30 cuadros por segundo en una tarjeta de video de gama media).\n\nEl recorrido baja desde una vista aérea de Culiacán reconstruida con datos reales, traza el camino a Plaza Sendero y a la Carretera México 15 con su tiempo en auto, y aterriza en la privada: acceso con caseta, casa club, alberca, deck, pádel, juegos, pérgolas, asadores y áreas verdes, todo tocable. El plano de 63 lotes sale de los planos del cliente, cada lote muestra su estado y se puede filtrar la lista de disponibles. El sol se calcula con la hora y la ubicación reales.\n\nHecho con Three.js, cielo y nubes volumétricas, vegetación con viento, materiales PBR e instanciado para mantener el rendimiento. Es el sitio público de la privada, en su propio dominio.",
+      "en": "After the first showroom, the challenge was to make the community look like an architectural render and move like a video game, even on a modest computer (the target is 30 frames per second on a mid-range graphics card).\n\nThe tour descends from an aerial view of Culiacán rebuilt from real data, traces the way to Plaza Sendero and Highway México 15 with drive times, and lands in the community: gated entrance, clubhouse, pool, deck, padel court, playground, pergolas, grills and green areas, all tappable. The 63-lot plan comes from the client's drawings, each lot shows its status and the list of available lots can be filtered. The sun is computed from the real time and location.\n\nBuilt with Three.js, volumetric sky and clouds, wind-swept vegetation, PBR materials and instancing to keep performance up. It is the community's public website, on its own domain."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": "https://las-ilusiones-residencial.com",
+    "tags": ["Three.js", "WebGL", "GIS", "Vite", "Bun"],
+    "published_at": "2026-11-30T12:00:00-07:00"
+  },
+  {
+    "id": "957bbc5a-dc99-5268-9564-47b93217255a",
+    "slug": "casa-estero",
+    "title": {
+      "es": "Casa Estero — un lote en Altata, del planeta a la alberca",
+      "en": "Casa Estero — a lot in Altata, from the planet to the pool"
+    },
+    "summary": {
+      "es": "Sitio 3D para vender un lote de playa de 7 × 17 m frente a la alberca de una privada en Altata, Sinaloa: la cámara baja desde el planeta hasta el lote, la casa proyectada se levanta mientras bajas y todo termina en un botón de WhatsApp.",
+      "en": "A 3D site to sell a 7 × 17 m beach lot facing the pool of a gated community in Altata, Sinaloa: the camera descends from the planet to the lot, the planned house rises as you scroll, and everything ends in a WhatsApp button."
+    },
+    "description_long": {
+      "es": "La idea era vender un terreno sin fotos de un lote vacío. La página empieza con la Tierra vista desde el espacio y, con la rueda del mouse, baja al Golfo, a la bahía, a la privada y al lote, con la altura a la vista.\n\nAl llegar se puede ver solo el lote o el lote con el proyecto de casa: dos niveles y roof garden con jacuzzi, asador y pérgola, 189 m², 3 recámaras y 2.5 baños, con sus planos. El sol se calcula para Altata y se puede cambiar la hora. La única llamada a la acción es «Contactar», que abre WhatsApp con un mensaje según lo que se está viendo; no muestra precios ni disponibilidad, y avisa siempre que la casa es un proyecto con imágenes ilustrativas.\n\nHecho con Three.js, atmósfera y nubes volumétricas, imágenes abiertas de la NASA y relieve de AWS (sin servicios de Google), GSAP y Vite. Publicado en semiproducción bajo Lienox.",
+      "en": "The goal was to sell a plot without photos of an empty lot. The page opens with Earth seen from space and, with the mouse wheel, descends to the Gulf, the bay, the community and the lot, with the altitude on screen.\n\nOnce there you can see the lot alone or with the planned house: two storeys and a roof garden with jacuzzi, grill and pergola, 189 m², 3 bedrooms and 2.5 bathrooms, with its plans. The sun is computed for Altata and the time of day can be changed. The only call to action is \"Contact\", which opens WhatsApp with a message based on what is on screen; it shows no prices or availability and always notes that the house is a project with illustrative images.\n\nBuilt with Three.js, volumetric atmosphere and clouds, open NASA imagery and AWS terrain (no Google services), GSAP and Vite. Published in semi-production under Lienox."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": "https://casa-estero-altata.lienox.com",
+    "tags": ["Three.js", "WebGL", "GIS", "GSAP", "Vite"],
+    "published_at": "2026-11-18T12:00:00-07:00"
+  },
+  {
+    "id": "fef71e5a-5b61-5149-8cb1-4a967b953501",
+    "slug": "hub-domotico",
+    "title": {
+      "es": "Hub domótico — placa propia con asistente de voz Claude",
+      "en": "Home-automation hub — custom board with a Claude voice assistant"
+    },
+    "summary": {
+      "es": "Diseño de hardware de un centro de domótica: placa de 4 capas para un Raspberry Pi CM5 con Zigbee/Thread, micrófonos y bocina, carcasa imprimible en 3D y una imagen de Home Assistant lista para usar con Claude como asistente de voz.",
+      "en": "Hardware design for a home-automation hub: a 4-layer board for a Raspberry Pi CM5 with Zigbee/Thread, microphones and a speaker, a 3D-printable enclosure and a ready-to-flash Home Assistant image with Claude as the voice assistant."
+    },
+    "description_long": {
+      "es": "Un proyecto de hardware de punta a punta: una computadora para la casa que controla dispositivos y se le habla en voz alta.\n\nLa placa base (revisión A) recibe un Raspberry Pi CM5 y suma radio Zigbee/Thread, dos puertos USB 3.0, dos micrófonos digitales, salida para bocina, alimentación por USB-C y arranque por microSD. Se diseñó en KiCad con esquemático de 6 hojas y circuito de 4 capas; pasa la revisión eléctrica y la de diseño sin conexiones pendientes. La carcasa se modeló para impresión 3D con ventilación y rejilla de bocina, y se comprobó que la placa encaja.\n\nEl software es la imagen oficial de Home Assistant sin tocar su sistema (así sigue recibiendo actualizaciones firmadas), más el soporte de la placa y una integración propia de voz: palabra de activación local, voz a texto y Claude como agente de conversación con la llave del dueño. La imagen pasa todas sus pruebas de validación. Es un diseño; todavía no se ha fabricado.",
+      "en": "An end-to-end hardware project: a home computer that controls devices and that you can talk to.\n\nThe carrier board (revision A) takes a Raspberry Pi CM5 and adds a Zigbee/Thread radio, two USB 3.0 ports, two digital microphones, a speaker output, USB-C power and microSD boot. It was designed in KiCad with a 6-sheet schematic and a 4-layer board; it passes the electrical and design-rule checks with no unconnected pads. The enclosure was modelled for 3D printing with ventilation and a speaker grille, and the board fit was checked.\n\nThe software is the official Home Assistant image with its system untouched (so it keeps receiving signed updates), plus board support and a custom voice integration: local wake word, speech-to-text and Claude as the conversation agent using the owner's key. The image passes all its validation checks. It is a design; it has not been manufactured yet."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": null,
+    "tags": ["KiCad", "Hardware", "Home Assistant", "Raspberry Pi", "Claude"],
+    "published_at": "2026-11-10T12:00:00-07:00"
+  },
+  {
+    "id": "2657a999-e2ba-5728-ad9c-8de7ed49bf4c",
+    "slug": "tormenta",
+    "title": {
+      "es": "Tormenta — ¿Esto es un videojuego?",
+      "en": "Tormenta — Is this a video game?"
+    },
+    "summary": {
+      "es": "Un caza vuela dentro de una supercelda con tornado, un leviatán de cristal que sale del mar y una flota de dirigibles. Todo está escrito en código, sin un solo modelo 3D ni imagen: se mira como película de 34 segundos o se pilota, con sonido.",
+      "en": "A fighter jet flies inside a supercell with a tornado, a crystal leviathan rising from the sea and a fleet of airships. All of it is written in code, without a single 3D model or image: watch it as a 34-second film or fly it yourself, with sound."
+    },
+    "description_long": {
+      "es": "La pregunta de la portada es el reto: que una página web se vea como un videojuego sin usar ni un modelo 3D ni una imagen. Todo sale del código: la supercelda que gira, las nubes que se atraviesan, el tornado, el mar, la costa en llamas, el caza, los dirigibles y el leviatán de cristal, una serpiente marina de unos 260 metros que emerge, sigue al avión con la cabeza y ruge.\n\nHay dos formas de entrar. «Ver la película» reproduce un recorrido de 34 segundos que se puede adelantar cuadro por cuadro con una línea de tiempo. «Pilotar el caza» da el control con teclado, con turbo, bengalas y marcadores de altura y velocidad. La música y los efectos acompañan las dos.\n\nPor debajo corre un motor de imagen propio con posproducción de cine: brillo en varios niveles, gradación de color, aberración, viñeta y grano, y una calidad que se ajusta sola al equipo. Hecho con Three.js y shaders propios; publicado en semiproducción bajo Lienox.",
+      "en": "The question on the cover is the challenge: making a web page look like a video game without using a single 3D model or image. Everything comes from code: the rotating supercell, the clouds you fly through, the tornado, the sea, the burning coast, the jet, the airships and the crystal leviathan, a sea serpent about 260 metres long that rises, follows the plane with its head and roars.\n\nThere are two ways in. \"Watch the film\" plays a 34-second flight you can scrub frame by frame on a timeline. \"Fly the jet\" hands you the controls on the keyboard, with boost, flares and altitude and speed readouts. Music and sound effects accompany both.\n\nUnderneath runs a custom rendering engine with cinema-grade post-production: multi-level bloom, colour grading, aberration, vignette and grain, plus quality that adapts to the device on its own. Built with Three.js and custom shaders; published in semi-production under Lienox."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": null,
+    "tags": ["Three.js", "WebGL", "GLSL", "Web Audio", "Bun"],
+    "published_at": "2026-11-09T12:00:00-07:00"
+  },
+  {
+    "id": "fedfc75c-4ddf-5e86-b154-abd6feb57606",
+    "slug": "volcan",
+    "title": {
+      "es": "Volcán — una erupción que corre en tu navegador",
+      "en": "Volcán — an eruption running in your browser"
+    },
+    "summary": {
+      "es": "«Esto tampoco es un video»: un volcán en erupción en 3D, con ríos de lava que llegan al mar y rayos dentro de la ceniza, que se dibuja en vivo. Se recorre en ocho tomas de documental, se pilota en helicóptero y se ajustan el color, el lente y el grano al momento.",
+      "en": "\"This isn't a video either\": an erupting volcano in 3D, with lava rivers reaching the sea and lightning inside the ash, drawn live. Explore it through eight documentary shots, fly it by helicopter, and adjust colour, lens and grain on the spot."
+    },
+    "description_long": {
+      "es": "La portada parece un video y no lo es: es un volcán que se calcula en tu navegador. La escena arranca como un montaje de dieciséis segundos con la gramática de un documental de catástrofes —llegada en helicóptero, el cráter desde arriba, la lava entrando al mar, la columna de ceniza desde abajo—, y cada una de las ocho tomas se puede elegir para que la cámara salte ahí.\n\n«Toma los mandos» entrega el helicóptero: se vuela con el teclado, se cambia la cámara, se enciende un reflector, se provoca una erupción y se elige el estado del mar entre calma, picado y temporal. Un panel deja cambiar la luz (atardecer, hora azul o noche), girar el cielo, abrir o cerrar el lente y subir el grano, y cada fenómeno —columna de ceniza, rayos, bombas de lava y vapor donde la lava toca el mar— se puede apagar para ver qué aporta. «Así se hizo» cuenta cómo una frase se volvió escena.\n\nEl cielo es una fotografía panorámica real de uso libre que también ilumina la escena; todo lo demás está escrito en código dentro de la misma página. Hecho con Three.js, shaders propios y sonido sincronizado; publicado en semiproducción bajo Lienox.",
+      "en": "The cover looks like a video and isn't one: it is a volcano computed in your browser. The scene opens as a sixteen-second montage with the grammar of a disaster documentary —arrival by helicopter, the crater from above, lava entering the sea, the ash column from below—, and any of the eight shots can be picked so the camera jumps there.\n\n\"Take the controls\" hands you the helicopter: fly it with the keyboard, switch cameras, turn on a searchlight, trigger an eruption and set the sea to calm, choppy or stormy. A panel lets you change the light (sunset, blue hour or night), rotate the sky, widen or tighten the lens and raise the grain, and every phenomenon —ash column, lightning, lava bombs and steam where lava meets the sea— can be switched off to see what it adds. \"How it was made\" tells how one sentence became a scene.\n\nThe sky is a real, freely licensed panoramic photo that also lights the scene; everything else is written in code inside the same page. Built with Three.js, custom shaders and synced sound; published in semi-production under Lienox."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": null,
+    "tags": ["Three.js", "WebGL", "GLSL", "Web Audio", "Bun"],
+    "published_at": "2026-11-06T12:00:00-07:00"
+  },
+  {
     "id": "f25d87a7-d0a4-5ece-9b7a-1ed653398fa2",
     "slug": "las-ilusiones",
     "title": {
@@ -145,7 +271,7 @@
     },
     "cover_image_url": null,
     "repo_url": null,
-    "demo_url": "https://inmuebles.lienox.com",
+    "demo_url": null,
     "tags": ["React", "Vite", "PWA", "Tailwind", "Recharts"],
     "published_at": "2026-10-12T12:00:00-07:00"
   },
@@ -184,6 +310,27 @@
     "demo_url": "https://lienox.com",
     "tags": ["AI Agents", "Workflows", "Automation", "Local-first", "Voice"],
     "published_at": "2026-08-13T15:15:21-07:00"
+  },
+  {
+    "id": "06be406f-d698-5cbd-b520-50c6028c0746",
+    "slug": "deposito-sanchez",
+    "title": {
+      "es": "Depósito Sánchez — punto de venta que no para sin internet",
+      "en": "Depósito Sánchez — a point of sale that keeps going offline"
+    },
+    "summary": {
+      "es": "Punto de venta, inventario y reportes para una cadena de expendios de cerveza en Culiacán: cobra por escaneo aunque se caiga la señal, maneja varias sucursales desde un panel del dueño e incluye un asistente de IA. App de escritorio para Windows y Linux, con demo en línea.",
+      "en": "Point of sale, inventory and reports for a chain of beer stores in Culiacán: it rings up sales by barcode even when the connection drops, runs several branches from an owner's dashboard and includes an AI assistant. Desktop app for Windows and Linux, with an online demo."
+    },
+    "description_long": {
+      "es": "En un expendio la caja no puede esperar a la nube. Depósito Sánchez cobra, imprime y guarda todo en la computadora de la tienda, y sincroniza cuando vuelve la señal.\n\nEl dueño ve en su panel las ventas del día, los tickets, el ticket promedio y las alertas de inventario de cada sucursal; también hay promociones, reabasto sugerido, control de cascos y envases, corte de caja, proveedores, clientes, gastos, nómina, estados financieros y una auditoría que no se puede borrar. El motor está probado contra ventas simultáneas: el inventario nunca queda en negativo, los traspasos entre sucursales se confirman en dos pasos y el corte calcula la diferencia contra lo esperado. Un servidor MCP deja que un asistente de IA consulte la misma información.\n\nHecho con Bun, Hono y PostgreSQL, React con Vite como PWA y Electron con base local para la versión de escritorio; la página de venta y la demo con datos ficticios viven en GitHub Pages.",
+      "en": "At a beer store the till cannot wait for the cloud. Depósito Sánchez rings up, prints and stores everything on the store's computer, and syncs when the connection comes back.\n\nThe owner's dashboard shows each branch's sales of the day, tickets, average ticket and stock alerts; there are also promotions, suggested restocking, returnable bottle tracking, cash-register closing, suppliers, customers, expenses, payroll, financial statements and an audit log that cannot be deleted. The engine is tested against simultaneous sales: stock never goes negative, transfers between branches are confirmed in two steps and closing computes the difference against what was expected. An MCP server lets an AI assistant query the same data.\n\nBuilt with Bun, Hono and PostgreSQL, React with Vite as a PWA, and Electron with a local database for the desktop version; the sales page and the demo with sample data live on GitHub Pages."
+    },
+    "cover_image_url": null,
+    "repo_url": null,
+    "demo_url": "https://diegogaxi.github.io/deposito-sanchez-landing/",
+    "tags": ["React", "Bun", "Hono", "PostgreSQL", "Electron", "MCP"],
+    "published_at": "2026-07-22T12:00:00-07:00"
   },
   {
     "id": "090b7d08-3382-47e2-9b6b-590e9464c521",
