@@ -150,21 +150,21 @@
     "id": "b7b97498-8075-5255-a5a5-594b967ec02e",
     "slug": "transportes-sanchez",
     "title": {
-      "es": "Transportes Sánchez — presentación comercial de una línea de carga",
-      "en": "Transportes Sánchez — sales kit for a freight carrier"
+      "es": "Transportes Sánchez — sitio web con analítica y panel propios",
+      "en": "Transportes Sánchez — website with its own analytics and dashboard"
     },
     "summary": {
-      "es": "Kit de presentación para una línea de autotransporte familiar de Culiacán: página web con fondo 3D al hacer scroll y mapa animado de rutas hasta la frontera, más PDF, presentación editable y un video 3D de 20 segundos, todo desde un mismo texto maestro.",
-      "en": "A sales kit for a family-run freight carrier from Culiacán: a website with a scroll-driven 3D background and an animated route map up to the border, plus a PDF, an editable deck and a 20-second 3D video, all from one master text."
+      "es": "Sitio web de una línea de carga familiar de Culiacán, hecho para el celular: un tractocamión 3D acompaña el scroll, un mapa traza la ruta hasta la frontera y los botones de llamar, WhatsApp y correo siempre están a la mano. Detrás, un panel con contraseña muestra quién visita y quién toca un botón de contacto, y avisa al celular del dueño.",
+      "en": "A website for a family-run freight carrier from Culiacán, built for phones: a 3D tractor-trailer follows the scroll, a map traces the route to the border, and the call, WhatsApp and email buttons are always within reach. Behind it, a password-protected dashboard shows who visits and who taps a contact button, and alerts the owner's phone."
     },
     "description_long": {
-      "es": "Transportes Sánchez lleva 20 años moviendo carga por Sinaloa, Sonora y Baja California, pero no tenía con qué presentarse ante un cliente nuevo.\n\nLa página es de una sola pantalla larga, pensada para el celular: un tractocamión renderizado acompaña el scroll, un mapa traza la ruta de Culiacán a Tijuana, y los botones de llamar, WhatsApp y correo quedan siempre a la mano. Tiene analítica propia sin cookies y un panel privado para ver las visitas.\n\nLas cuatro piezas (web, PDF, presentación y video 3D hecho en Blender con voz y música) comparten un mismo texto maestro para que ningún dato se contradiga. Publicada en semiproducción bajo Lienox.",
-      "en": "Transportes Sánchez has moved freight across Sinaloa, Sonora and Baja California for 20 years, but had nothing to show a new client.\n\nThe site is one long, phone-first page: a rendered tractor-trailer follows the scroll, a map traces the route from Culiacán to Tijuana, and the call, WhatsApp and email buttons are always within reach. It has its own cookie-free analytics and a private panel to see visits.\n\nThe four pieces (website, PDF, deck and a 3D video made in Blender with voice and music) share one master text so no figure contradicts another. Published in semi-production under Lienox."
+      "es": "Transportes Sánchez lleva 20 años moviendo carga por Sinaloa, Sonora y Baja California y no tenía dónde presentarse ante un cliente nuevo. El sitio cuenta la empresa en una sola página larga: la flota de cajas secas y plataformas, las unidades con GPS, los operadores en regla y un mapa animado de Culiacán a Hermosillo, Mexicali y Tijuana. De fondo, un tractocamión renderizado avanza cuadro por cuadro con el scroll.\n\nLa medición es propia, sin cookies ni servicios de terceros: el panel muestra visitas por día, visitantes únicos, de dónde llegan, celular o computadora, hasta dónde bajan en la página, a qué hora entran, desde qué estado y qué botón de contacto tocaron. La ubicación se calcula en el propio servidor y la dirección de internet se descarta al momento. Cuando alguien toca Llamar, WhatsApp o Correo, el panel lo resalta y llega una notificación a los celulares que el dueño activó, con reglas para no repetir avisos.\n\nHecho con HTML, CSS y GSAP para el sitio, y Bun con SQLite para el servidor, la analítica, el panel con contraseña y los avisos push; tiene pruebas automáticas del envío de avisos. Publicado en semiproducción bajo Lienox.",
+      "en": "Transportes Sánchez has moved freight across Sinaloa, Sonora and Baja California for 20 years and had nowhere to introduce itself to a new client. The site tells the company's story on one long page: the fleet of dry vans and flatbeds, GPS-tracked units, licensed drivers and an animated map from Culiacán to Hermosillo, Mexicali and Tijuana. In the background, a rendered tractor-trailer moves frame by frame with the scroll.\n\nAnalytics are built in, with no cookies or third-party services: the dashboard shows daily visits, unique visitors, where they come from, phone or desktop, how far they scroll, what time they arrive, which state they are in and which contact button they tapped. Location is computed on the server itself and the internet address is discarded immediately. When someone taps Call, WhatsApp or Email, the dashboard highlights it and a notification reaches the phones the owner enabled, with rules to avoid repeat alerts.\n\nBuilt with HTML, CSS and GSAP for the site, and Bun with SQLite for the server, analytics, password-protected dashboard and push alerts; the alert delivery has automated tests. Published in semi-production under Lienox."
     },
     "cover_image_url": null,
     "repo_url": null,
     "demo_url": "https://transportes-sanchez.lienox.com/",
-    "tags": ["Bun", "GSAP", "Blender", "HTML/CSS", "Analytics"],
+    "tags": ["Bun", "SQLite", "GSAP", "Web Push", "Analytics"],
     "published_at": "2026-11-03T12:00:00-07:00"
   },
   {
